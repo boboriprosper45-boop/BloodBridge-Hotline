@@ -1,0 +1,14 @@
+{
+  "name": "bloodbridge-hotline",
+  "version": "1.0.0",
+  "description": "BloodBridge: a real-time voice AI hotline that matches urgent blood requests to nearby donors by phone, built on Twilio Conversation Relay.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/local-call.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "dependencies": { "ws": "^8.18.0" }
+}
