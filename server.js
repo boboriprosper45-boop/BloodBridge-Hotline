@@ -1,6 +1,6 @@
 import http from "node:http";
 import { WebSocketServer } from "ws";
-import { agentReply, GREETING } from "./src/agent.js";
+import { agentReply, GREETING } from "./agent.js";
 
 const PORT = process.env.PORT || 8080;
 const sessions = new Map();
